@@ -62,7 +62,6 @@ You can insert a quote with an indent style by using ```>```
 > This is a quote
 ```
 
-
 Highlight text (Doesn't work on Github)
 ```Markdown
 <mark style="background: #EF893D">Highlighted Text</mark>
@@ -93,9 +92,9 @@ Add a separator
 
 Use ![] and another set of parentheses inside the square brackets of a link to make a button. The parentheses here specify an image url to display for the button.
 
-    ```Markdown
-    [![alt text](https://example.com/example.png)](https://www.example.com)
-    ```
+```Markdown
+[![alt text](https://example.com/example.png)](https://www.example.com)
+```
 
 Example of linked image [![alt text](https://raw.githubusercontent.com/CaedmonMyers/untitled-repo/main/Images/Robohornet.png)](https://www.example.com)
 
