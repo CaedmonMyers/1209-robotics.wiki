@@ -39,29 +39,51 @@ Use one asterisk or an underscore before and after the text for _italics_ ```*Th
 ```Markdown
 _Example Text_
 ``` 
+Use two (~) before and after the text for ~~strikethrough~~.
+```Markdown
+~~Example Text~~
+``` 
 <u>Underline</u>:
 ```HTML
 <u>Example Text</u>
 ``` 
+Use the ```<sub>``` tag to make something <sub>subscript</sub>
+```Markdown
+<sub>Example Text</sub>
+```
+Use the ```<sup>``` tag to make something <sup>superscript</sup>
+```Markdown
+<sup>Example Text</sup>
+```
 
-Highlight text
+You can insert a quote with an indent style by using ```>```
+> This is a quote
+```Markdown
+> This is a quote
+```
+
+
+Highlight text (Doesn't work on Github)
 ```Markdown
 <mark style="background: #EF893D">Highlighted Text</mark>
 ```
 
 Use ```*``` or ```-``` to add bullet points
-    ```Markdown
-    - List item
-    - List item
-    - List item
-    ```
+```Markdown
+- List item
+- List item
+- List item
+```
 Use ```1.```, ```2.```, ```3.```, etc. to make a numbered list 
-    ```Markdown
-    1. List item 1
-    2. List item 2
-    3. List item 3
-    ```
-Use ```<hr>``` to add a line separator
+```Markdown
+1. List item 1
+2. List item 2
+3. List item 3
+```
+Add a separator
+```Markdown
+<hr>
+``` 
 
 ### Links
 * Use brackets [] and parentheses () together to make a hyperlink. Link text goes in brackets and the url in the parentheses. - [Example Title](https://www.example.com) 
