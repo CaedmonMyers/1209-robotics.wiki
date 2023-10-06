@@ -1,3 +1,4 @@
+<!--<br>
 
 #### [Home](https://github.com/CaedmonMyers/untitled-repo/wiki)
 <hr>
@@ -21,4 +22,4 @@
 
 - <a href="https://github.com/CaedmonMyers/untitled-repo/wiki/Editing-Markdown-Website-Pages#editing-outreach">Editing Outreach</a></h4>
 
-</details>
+</details>-->
