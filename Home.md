@@ -11,14 +11,19 @@ Our sponsors are also stored in Markdown files. To edit them file, make changes 
 ## Using Markdown
 
 ### Text
-* # '#' - Large heading
-* ## '##' - Subheading
-* ### '###' - Medium heading
-* #### '####' - Small heading
-* ##### '#####' - Very Small heading
-* ###### '######' - Tiny heading
+* ```# - Large heading```
+* ```## - Subheading```
+* ```### - Medium heading```
+* ```#### - Small heading```
+* ```##### - Very Small heading```
+* ```###### - Tiny heading```
 
 ### Formatting
 * Use mark to add color to text - ```<mark style="background: #EF893D">Highlighted Text</mark>```
-
-
+* Use ```*``` or ```-``` to add bullet points
+* Use ```1.```, ```2.```, ```3.```, etc. to make a numbered list 
+    ```
+    1. List item 1
+    2. List item 2
+    3. List item 3
+    ```
