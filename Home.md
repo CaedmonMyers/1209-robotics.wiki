@@ -1,4 +1,4 @@
-# Welcome to the wiki!
+# Welcome
 
 Navigate with the sidebar or the links below.
 
