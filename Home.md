@@ -11,20 +11,37 @@ Our sponsors are also stored in Markdown files. To edit them file, make changes 
 ## Using Markdown
 
 ### Text
-* ```# - Large heading```
-* ```## - Subheading```
-* ```### - Medium heading```
-* ```#### - Small heading```
-* ```##### - Very Small heading```
-* ```###### - Tiny heading```
+```Markdown
+# Large heading
+```
+```Markdown
+## Subheading
+```
+```Markdown
+### Medium heading
+```
+```Markdown
+#### Small heading
+```
+```Markdown
+##### Very Small heading
+```
+```Markdown
+###### Smallest heading
+```
+Paragraph text is the default style.
 
 ### Formatting
-* Use mark to add color to text - ```<mark style="background: #EF893D">Highlighted Text</mark>```
-* Use ```*``` or ```-``` to add bullet points
-* Use ```1.```, ```2.```, ```3.```, etc. to make a numbered list 
-    ```
-    1. List item 1
-    2. List item 2
-    3. List item 3
-    ```
+Use two asterisks or underscores before and after the text for **bold**. ```**This text is bold**``` ```__This text is also bold__```
+```Markdown
+**Example Text**
+``` 
+Use one asterisk or an underscore before and after the text for _italics_ ```*This text is italic*``` ```_This text is also italic_```
+```Markdown
+_Example Text_
+``` 
+<u>Underline</u>:
+```HTML
+<u>Example Text</u>
+``` 
 [View More](https://github.com/CaedmonMyers/untitled-repo/wiki/Markdown-Basics)
