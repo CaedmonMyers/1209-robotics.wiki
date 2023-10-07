@@ -2,6 +2,134 @@
 This page will help you learn how to edit the HTML on our website and help you get familiar with what the code does.
 
 ## Basic Stricture Template
-This page demonstrates the basic elements on our website and is the page we will be using to explain code mostly.
+[This page](https://github.com/CaedmonMyers/untitled-repo/blob/main/template.html) demonstrates the basic elements on our website and is the page we will be using to explain code mostly.
 
 
+```HTML
+<!DOCTYPE html>
+
+<head>
+    <!--This code requests for search engines to avoid indexing the site-->
+    <meta name="robots" content="noindex">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!--Import Jquery to load header and footer-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <!--Link CSS-->
+    <link rel="stylesheet" type="text/css" media="all" href="css/base.css" />
+    <!--Page title in tabs and search results-->
+    <title>Page Name | 12:09 Robohornets</title>
+    <!--Description for search results. The content of this is extremely important to optimizing our SEO.-->
+    <meta name="description"
+        content="Description for Google Search results">
+
+    <!--Favicon Code-->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#ef893d">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+
+    <!--Code for Microsoft Clarity heatmap and analytics-->
+    <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "j6oi0l76n9");
+    </script>
+
+<!--Code for Google Analytics-->
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B1QD5KKPDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-B1QD5KKPDC');
+</script>
+</head>
+
+<body style="background-color: #484848">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!--Code to display header-->
+    <div id="header" class="headerContainer"></div>
+
+    <!--Banner image and page title-->
+    <div class="ZStack">
+        <img src="Images/Banners/coverImage.png" class="titleImage">
+        <h1 class="titleText">Header Title</h1>
+        <br>
+
+
+        <div class="lowerContent">
+            <div class="bodyContainer">
+                <h3 class="bodyText">Description Text</h3>
+            </div>
+
+            <br>
+
+            <div class="bodyContainer">
+                <h2 class="leftAlign">Example Title</h2>
+                <h3 class="bodyText">Description Text</h3>
+            </div>
+
+            <br>
+
+            <div class="bodyContainer">
+                <h2 class="leftAlign">Button Section Title</h2>
+                <div class="buttonContainer">
+                    <a href="" class="defaultButton">Learn More</a>
+                </div>
+            </div>
+
+            <div id="socials" class="socialsContainer"></div>
+
+            <br>
+            <br>
+
+            <!--Display footer-->
+            <div id="footer" class="footerContainer"></div>
+        </div>
+        <!--This script loads in the header and footer files so they can be used-->
+        <script>
+            $(function () {
+                $("#header").load("header.html");
+                $("#footer").load("footer.html");
+                $("#socials").load("socials.html");
+            });
+        </script>
+</body>
+</div>
+```
+
+
+## HTML head section
+### Title
+- This element is the code for the title that shows in browser tabs and in search results.
+- The title should be formatted as the page name separated by a ```|``` and then the site name.
+- It will look something like this: ```<title>Page Name | 12:09 Robohornets</title>```
+
+### Description
+- This element adds a description for search results
+- It is important for SEO
+- ```<meta name="description" content="Description for Google Search results">```
+
+### Favicons
+- These elements link images from the site root directory to the images that show up next to the tab title or when pinned
+- This requires multiple lines of code to account for different devices
+- You can use online websites like this one to generate code and favicon files
+- Here's the code for the current website setup:
+```HTML
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#ef893d">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+```
