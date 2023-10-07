@@ -5,6 +5,8 @@ Navigate with the sidebar or the links below.
 ## Learn our Website
 Learn how our website html works and how to use elements in the html files
 
+[Get Started](https://github.com/CaedmonMyers/untitled-repo/wiki/Learning-our-Website-HTML)
+
 <hr>
 
 ## Edit Markdown Files
