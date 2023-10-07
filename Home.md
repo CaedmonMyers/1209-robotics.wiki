@@ -8,6 +8,9 @@ Our news articles are stored in Markdown files (.md). To edit the news file, mak
 ## Edit and Add Sponsors
 Our sponsors are also stored in Markdown files. To edit them file, make changes to [sponsors.md](https://github.com/CaedmonMyers/untitled-repo/blob/main/sponsors.md) and commit the changes.
 
+## Learn our Website
+Learn how our website html works and how to use elements in the html files
+
 ## Using Markdown
 
 ### Text
