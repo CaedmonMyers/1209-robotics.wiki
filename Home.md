@@ -8,11 +8,11 @@ Learn how our website html works and how to use elements in the html files
 <hr>
 
 ## Edit Markdown Files
-Our news articles are stored in Markdown files (.md). To edit the news file, make changes to [news.md](https://github.com/CaedmonMyers/untitled-repo/blob/main/news.md) and commit the changes.
-
 We store data for news articles, sponsors, and outreach in Markdown (.md) files. Markdown is easier to read and write than HTML but less customizable. The markdown files can be edited at the following links: [news.md](https://github.com/CaedmonMyers/untitled-repo/blob/main/news.md), [sponsors.md](https://github.com/CaedmonMyers/untitled-repo/blob/main/sponsors.md), [outreach.md](https://github.com/CaedmonMyers/untitled-repo/blob/main/outreach.md)
 
 Note: The styles and scripts for these files do not display correctly on Github (they will be plain text). They will still appear correctly on the actual website.
+
+[Learn More](https://github.com/CaedmonMyers/untitled-repo/wiki/Editing-Markdown-Website-Pages)
 
 <hr>
 
