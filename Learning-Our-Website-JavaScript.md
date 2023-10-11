@@ -1,4 +1,4 @@
-# Learn Our Website JavaScript
+# Learning Our Website: JavaScript
 
 ## Animate Link Hover
 We use a very small amount of JavaScript on our website. At the moment, it is only used for link animations for inline text and loading files like the header and footer. The code below is used to animate the change from white to orange and back again when hovering on the text. This works with the HTML and CSS styles to get the links to change color because CSS doesn't let us animate this.
