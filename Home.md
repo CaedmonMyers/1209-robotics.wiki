@@ -3,9 +3,10 @@
 Navigate with the sidebar or the links below.
 
 ## Learn our Website
-Learn how our website html works and how to use elements in the html files
+Learn how our website code works and how to use elements in the different files
 
-[Get Started](https://github.com/CaedmonMyers/untitled-repo/wiki/Learning-our-Website-HTML)
+Get Started:
+[HTML](https://github.com/CaedmonMyers/untitled-repo/wiki/Learning-our-Website-HTML) [CSS](https://github.com/CaedmonMyers/untitled-repo/wiki/Learning-our-Website-HTML) [JavaScript](https://github.com/CaedmonMyers/untitled-repo/wiki/Learning-our-Website-JavaScript)
 
 ## Edit Markdown Files
 We store data for news articles, sponsors, and outreach in Markdown (.md) files. Markdown is easier to read and write than HTML but less customizable. The markdown files can be edited at the following links: [news.md](https://github.com/CaedmonMyers/untitled-repo/blob/main/news.md), [sponsors.md](https://github.com/CaedmonMyers/untitled-repo/blob/main/sponsors.md), [outreach.md](https://github.com/CaedmonMyers/untitled-repo/blob/main/outreach.md)
