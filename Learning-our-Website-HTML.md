@@ -19,6 +19,8 @@ This page will help you learn how to edit the HTML on our website and help you g
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
     <!--Link CSS-->
     <link rel="stylesheet" type="text/css" media="all" href="css/base.css" />
+    <!--Link Javascript for link hover animations and other similar features-->
+    <script src="js/script.js"></script>
     <!--Page title in tabs and search results-->
     <title>Page Name | 12:09 Robohornets</title>
     <!--Description for search results. The content of this is extremely important to optimizing our SEO.-->
@@ -116,6 +118,12 @@ This page will help you learn how to edit the HTML on our website and help you g
 - This code links the CSS for the whole website to the html page
 ```HTML
 <link rel="stylesheet" type="text/css" media="all" href="css/base.css" />
+```
+
+### Connect JavaScript
+- This code connects the JavaScript file for the website. It contains code to load headers and footers as well as for link hover animations.
+```js
+<script src="js/script.js"></script>
 ```
 
 ### Add Jquery
@@ -304,8 +312,8 @@ These are different types of containers for body content.
 ```
 
 ### Loading files from Jquery
-- This code is required to load in html files for the header, footer, and socials
-- If this is not added, the files will not show up at all
+- This code is no longer required in the HTML. As long as you connect JavaScript, these will load correctly without more code.
+- If you don't need the animated links, you can add this to the page instead. The adding ```script.js``` method mentioned above works better and I would still recommend that one.
 ```HTML
 <script>
     $(function () {
