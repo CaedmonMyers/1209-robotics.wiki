@@ -52,4 +52,4 @@ _Example Text_
 ```HTML
 <u>Example Text</u>
 ``` 
-[View More](https://github.com/CaedmonMyers/untitled-repo/wiki/Markdown-Basics)
+[Learn More](https://github.com/CaedmonMyers/untitled-repo/wiki/Markdown-Basics)
