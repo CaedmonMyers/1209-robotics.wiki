@@ -3,10 +3,13 @@
 Navigate with the sidebar or the links below.
 
 ## Learn our Website
-Learn how our website code works and how to use elements in the different files
+Learn how our website code works and how to use elements in the different files. We use four types of "code" including HTML, CSS, JavaScript, and Markdown (technically, only JavaScript is code, html and markdown are markup languages, and css is a stylesheet)
 
 Get Started:
 [HTML](https://github.com/CaedmonMyers/untitled-repo/wiki/Learning-our-Website-HTML) [CSS](https://github.com/CaedmonMyers/untitled-repo/wiki/Learning-our-Website-CSS) [JavaScript](https://github.com/CaedmonMyers/untitled-repo/wiki/Learning-Our-Website-JavaScript)
+
+## What do you need to know?
+Different parts of the website need knowledge on different things. If you are editing the website structure and layout, you'll need knowledge of HTML. If you are changing the styles, you'll need CSS and basic HTML knowledge. To edit pages such as news, outreach, etc. you'll need to know Markdown and a few basic HTML elements. To edit scripts to load or animate elements, you'll need basic knowledge of JavaScript.
 
 ## Edit Markdown Files
 We store data for news articles, sponsors, and outreach in Markdown (.md) files. Markdown is easier to read and write than HTML but less customizable. The markdown files can be edited at the following links: [news.md](https://github.com/CaedmonMyers/untitled-repo/blob/main/news.md), [sponsors.md](https://github.com/CaedmonMyers/untitled-repo/blob/main/sponsors.md), [outreach.md](https://github.com/CaedmonMyers/untitled-repo/blob/main/outreach.md)
