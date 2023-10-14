@@ -48,3 +48,5 @@ $(function () {
 });
 ```
 This code is embedded in an HTML ```<script>``` tag on pages where it's needed.
+
+Do not under any circumstances add script.js in any files being embedded using the above method. This includes header.html, footer.html, and socials.html. This will slow down the website on every page and will cause a bunch of bugs (I know this from spending several hours of debugging this exact problem). It will basically cause an infinite loop of loading these files and crash the website eventually.
